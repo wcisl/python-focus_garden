@@ -1,0 +1,6 @@
+# 运行依赖（Windows 10/11，Python 3.10+，开发环境 Python 3.13）
+PyQt6>=6.6
+PyMySQL>=1.1
+
+# 仅重新生成实训报告时需要（scripts/build_report.py）
+python-docx>=1.1
